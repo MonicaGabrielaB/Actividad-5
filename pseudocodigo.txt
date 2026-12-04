@@ -1,0 +1,26 @@
+Inicio del programa 
+Repetir mientras la opción sea diferente de 0
+Primero se muestra el menú principal:
+1. Cotizador de productos
+2. Sistema de tarifas de museo
+3. Registro diario de ventas
+4. Calculadora de consumo eléctrico
+0. Salir
+==================================
+Primero se pide al usuario elegir una opción:
+Si el dato ingresado no es un numero valido:
+ Se muestra mensaje de error y vuelve a pedir elegir una opción 
+Si se elige la opción 1:
+ Se ejecuta el cotizador de productos y al finalizar vuelve al menú
+Si se elige la opción 2:
+ Se ejecuta el sistema de tarifas de museo y al finalizar vuelve al menú
+Si se elige la opción 3:
+ Se ejecuta el registro diario de ventas  y al finalizar vuelve al menú
+Si se elige la opción 4:
+ Se ejecuta la calculadora de consumo eléctrico y al finalizar vuelve al menú
+Si se elige la opción 0:
+ Se muestra el mensaje de despedida y se termina el programa
+Si es otro numero distinto
+ Muestra que la opción es invalida y vuelve al menú
+
+Fin del programa
